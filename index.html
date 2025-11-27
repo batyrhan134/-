@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ветеринарная клиника "Good Boy"</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; background: #f7f7f7; }
+        header { background: #00436a; padding: 20px; color: white; text-align: center; }
+        nav { background: #00436a; padding: 10px; text-align: center; }
+        nav a { color: white; margin: 0 15px; text-decoration: none; font-weight: bold; }
+        .hero { background: url('55-11.jpg') center/cover; height: 350px; display: flex; align-items: center; justify-content: center; color: white; font-size: 32px; font-weight: bold; }
+        section { padding: 40px; max-width: 1000px; margin: auto; background: white; margin-top: 30px; border-radius: 10px; }
+        h2 { margin-top: 0; }
+        .services div { padding: 10px 0; border-bottom: 1px solid #ddd; }
+        .doctor { display: flex; gap: 20px; margin-bottom: 20px; }
+        .doctor img { width: 120px; border-radius: 10px; }
+        footer { background: #00436a; color: white; text-align: center; padding: 20px; margin-top: 40px; }
+        input, textarea { width: 100%; padding: 10px; margin: 10px 0; border-radius: 5px; border: 1px solid #ccc; }
+        button { background: #00436a; color: white; padding: 10px 20px; border: none; border-radius: 5px; cursor: pointer; }
+        button:hover { opacity: 0.9; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Ветеринарная клиника "Good Boy"</h1>
+    <p>Забота о вашем питомце — наша профессия</p>
+</header>
+
+<nav>
+    <a href="#services">Услуги</a>
+    <a href="#doctors">Врачи</a>
+    <a href="#contact">Контакты</a>
+</nav>
+
+<div class="hero">Здоровье питомцев на первом месте</div>
+
+<section id="services">
+    
+    <h2>Наши услуги</h2>
+    <div class="services">
+        <div>✔ Терапия — осмотр, лечение, консультации</div>
+        <div>✔ Вакцинация — прививки для кошек, собак, грызунов</div>
+        <div>✔ Хирургия — операции любой сложности</div>
+        <div>✔ Диагностика — УЗИ, анализы, рентген</div>
+        <div>✔ Стационар — круглосуточное наблюдение</div>
+        <div>✔ Груминг — стрижка и уход</div>
+    </div>
+</section>
+
+<section id="doctors">
+    <h2>Наши специалисты</h2>
+    
+    <div class="doctor">
+        <img src="https://images.unsplash.com/photo-1607746882042-944635dfe10e?auto=format&fit=crop&w=300&q=60" alt="Врач">
+        <div>
+            <h3>Иванов Сергей</h3>
+            <p>Ветеринарный врач-терапевт с 10-летним опытом.</p>
+        </div>
+    </div>
+
+    <div class="doctor">
+        <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=300&q=60" alt="Врач">
+        <div>
+            <h3>Мария Петрова</h3>
+            <p>Хирург-ветеринар, специалист по сложным операциям.</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Связаться с нами</h2>
+    <p><strong>Адрес:</strong> г. Астана, ул. Айтматова 53</p>
+    <p><strong>Телефон:</strong> +7 (777) 123-45-67</p>
+    <p><strong>Email:</strong> clinic@example.com</p>
+
+    <h3>Форма обратной связи</h3>
+    <form>
+        <input type="text" placeholder="Ваше имя" required>
+        <input type="text" placeholder="Телефон" required>
+        <textarea rows="4" placeholder="Ваше сообщение"></textarea>
+        <button>Отправить</button>
+    </form>
+</section>
+
+<footer>
+    © 2025 Ветеринарная клиника "Good Boy". Все права защищены.
+</footer>
+
+</body>
+</html>
